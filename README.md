@@ -3,6 +3,7 @@
 A knowledge-base AI assistant for an ed-tech company. It answers **only** from curated content, cites its sources, and refuses when the answer isn't in the knowledge base — so every answer is trustworthy and traceable.
 
 > ℹ️ The source code is private. This is a write-up of the product, how it was built, and the design decisions.
+> 🛠️ Built with Claude Code under my direction, from spec to production deploy: I wrote the specs, reviewed every change and owned the architecture and data decisions.
 
 ## Problem
 
